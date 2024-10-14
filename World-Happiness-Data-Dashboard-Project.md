@@ -1,0 +1,2 @@
+This Tableau dashboard displays the world happiness data between 2015-2019 and it also shows other metrics such as year on year happiness in Nigeria, relationship between happiness and GDP and top 10 happiest countries in 2019. You can fully interact with the dashboard using this link [here](https://public.tableau.com/app/profile/ometere.makoju/viz/WorldHappinessReportDashboard_17288316228900/Dashboard1)
+![Dashboard 1 (1)](https://github.com/user-attachments/assets/e2bea488-6de7-4eb5-b0d3-67a90b0176d0)
